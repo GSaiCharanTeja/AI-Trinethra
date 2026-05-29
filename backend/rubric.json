@@ -1,0 +1,14 @@
+{
+  "score_bands": {
+    "1-3": "Needs Attention",
+    "4-6": "Productive",
+    "7-10": "Performance"
+  },
+  "kpis": [
+    "Execution",
+    "Systems Building",
+    "Communication",
+    "Documentation",
+    "Problem Solving"
+  ]
+}
